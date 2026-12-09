@@ -1,0 +1,67 @@
+body{
+    gap:1rem;
+    padding:10px;
+    margin:50px 0;
+    background-color:lightgray;
+}
+hr{
+    border:none;
+    height:2px;
+    background-color:black;
+    margin:25px 0;
+}
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 1rem;
+}
+.dark{
+    background-color:black;
+    text-color:white;
+}
+#education {
+    display:flex;
+    flex-direction: column;
+    gap:1rem;
+}
+table,th,td{
+    border:2px solid black;
+    border-collapse:collapse;
+}
+th,td{
+    padding:10px;
+}
+section li{
+    display:inline-block;
+    padding: 10px 20px;
+    margin:5px;
+    background-color:lightblue;
+    border-radius:20px;
+    list-style:none;
+}
+#name{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+#email{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+#message{
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+#campus_map{
+    display:flex;
+    flex-direction:row;
+    gap:1rem;
+}
+.flex-container{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+}
