@@ -3,83 +3,145 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Mounika | Student Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
-  <div>
-    <header >
-      <nav class="navbar">
-            <h1>Mounika</h1>
-            <a href="#about">About</a>
-            <a href="#education">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contacts</a>
-            <form class="dark">
-                <button type="button" onclick="changeBackground()">Dark</button>
-            </form>
-            <script>
-                function changeBackground(){
-                    document.body.classList.toggle("dark");
-                }
-            </script>
-      </nav>
-    </header>
-  </div>
-  <hr>
-  <div>
-     <h1>Good morning,I am Mounika</h1>
-     <p>I am a passionate web developer with experience in creating responsive and user-friendly websites.</p>
-     <button type="button"> view projects </button>
-     <button type="button"> contact me </button>
-  </div>
-  <hr>
-  <div>
-     <h1>About me</h1>
-     <p>I am a passionate web developer with experience in creating responsive and user-friendly websites.</p>
-     <section>
-        <ul>
-          <li>Coding</li>
-          <li>Music</li><li>Scrolling</li></ul></section>
-  </div>
-  <hr>
-  <div>
-    <table>
-       <h1>Education</h1>
-       <tr><th>Course</th><th>Institute</th><th>Year</th></tr>
-       <tr><td>B.Tech CSE </td><td>RGUKT Nuzvid</td><td>2023-2027</td></tr>
-       <tr><td>Intermediate</td><td>RGUKT Nuzvid</td><td>2021-2023</td></tr>
-       <tr><td>SSC</td><td>AP Model School</td><td>2021</td></tr>
-    </table>
-  </div>
-  <div>
-    <h1>Skills</h1>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>Git</li>
-      <li>Python</li>
-      <li>SQL</li>
-    </ul>
-  </div>
-
-
-  <div>
-    <h1>Contact</h1>
-    <form>
-        <input type="text" id="name" name="name" placeholder="Name" required><br>
-        <input type="email" id="email" name="email" placeholder="Email" required><br>
-        <textarea id="message" name="message" placeholder="Your message here..." rows="4" cols="50" required></textarea><br>
-        <input type="submit" value="Submit">
+  <header class="site-header" id="top">
+     <nav class="navbar container">
+        <div class="nav-links" id="navLinks"></div>
+          <a href="#about">About</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contacts</a>
+        </div>
+        <button class="theme-button" id="themeBtn" type="button">☀ Light</button>
+     </nav>         
+  </header>
+  
+  <main>
+    <section class="hero container" id="home">
+       <div class="hero-copy">
+          <p class="eyebrow">HELLO, WORLD! — WELCOME TO MY SPACE</p>
+        <h1><span id="greeting">Hello</span>, I'm <span class="accent">Mounika</span></h1>
+        <h2>Computer Science Student <span class="muted">|</span> <span id="typedRole">Frontend Learner</span></h2>
+        <p class="hero-description">I enjoy turning ideas into useful digital experiences and learning something new with every project.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button secondary" href="#contact">Let's connect</a>
+        </div>
+          <p class="availability"><span class="status-dot"></span> Open to learning and collaboration</p>
+       </div>
+       <div class="hero-art">
+        <img src="images/profile.jpg" alt="Illustrated profile avatar representing Mounika">
+        <div class="floating-note">Curious mind<br><strong>Creative builds</strong></div>
+       </div>
+    </section>
     
-      <iframe id="campus_map" title="campus_map" name="iframe_a" >
-         <map name="contact-map">
-           <area shape="rect" coords="0,0,100,100" href="https://www.google.com" target="_blank">
-         </map>
-      </iframe>
-    </form>
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE INTRODUCTION</p>
+        <h2>About <span class="accent">me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p class="lead">I'm , an undergraduate computer science student who likes exploring how technology can solve everyday problems.</p>
+          <p>At the moment, I'm strengthening my foundations in web development, programming and problem-solving. I learn best by building small projects, experimenting with ideas and improving them step by step.</p>
+        </div>
+        <div class="interest-panel">
+          <h3>Outside the code editor</h3>
+          <ul class="interest-list">
+            <li>Reading about technology</li>
+            <li>GATE Aspirant</li>
+            <li>Listening to music</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    
+    <section>
+     <div class="container">
+       <div class="section-heading">
+          <p class="eyebrow">MY LEARNING JOURNEY</p>
+          <h2>Education</h2>
+       </div>
+       <div class="table-wrap">
+         <table>
+           <caption>Academic background - sample information</caption>
+           <thead>
+             <tr><th>Course</th><th>Institute</th><th>Year</th></tr>
+           </thead>
+           <tbody>
+             <tr><td>B.Tech CSE </td><td>RGUKT Nuzvid</td><td>2023-2027</td></tr>
+             <tr><td>Intermediate</td><td>RGUKT Nuzvid</td><td>2021-2023</td></tr>
+             <tr><td>SSC</td><td>AP Model School</td><td>2021</td></tr>
+           </tbody>
+         </table>
+       </div>
+     </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">TOOLS IN MY TOOLKIT</p>
+        <h2>Skills & technologies</h2>
+      </div>  
+      <p class="section-intro">A growing set of skills that I use while learning and building.</p>
+      <div class="skill-grid" id="skillGrid"></div>
+    </section>
+  
+    <section class="section section-tint" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">THINGS I'VE BEEN BUILDING</p>
+          <h2>Selected <span class="accent">projects</span></h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="section-heading">
+        <p class="eyebrow">HAVE AN IDEA?</p>
+        <h2>Let's <span class="accent">talk</span></h2>
+        <p class="section-intro">Send a message or find me through the links below.</p>
+      </div>
+      <div class="contact-grid">
+         <form  class="contact-form" id="contactForm">
+          <input type="text" id="name" name="name" placeholder="Name" required><br>
+          <input type="email" id="email" name="email" placeholder="Email" required><br>
+          <textarea id="message" name="message" placeholder="Your message here..." rows="4" cols="50" required></textarea><br>
+          <button class="button primary" type="submit">Send message ↗</button>
+         </form>
+         <aside class="contact-aside">
+          <div class="contact-card">
+            <span class="contact-icon">✉</span>
+            <h3>Email</h3>
+            <a href="mounikamavuri0@gmail.com">mounikamavuri0@gmail.com</a>
+          </div>
+          <div class="contact-card">
+            <span class="contact-icon">⌘</span>
+            <h3>Find me online</h3>
+            <p><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub profile</a></p>
+            <p><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></p>
+          </div>
+          <div class="map-frame">
+            <iframe title="Map showing a sample location in Nuzvid" src="https://www.openstreetmap.org/export/embed.html?bbox=78.45%2C17.38%2C78.50%2C17.43&amp;layer=mapnik"></iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
   </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+       <p>© <span id="year"></span> Mounika. Built while learning.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+
 </body>
 </html>
